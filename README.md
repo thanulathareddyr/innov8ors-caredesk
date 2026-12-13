@@ -12,7 +12,7 @@ Full-stack multilingual hospital OPD voice receptionist, clinical red-flag triag
 ## Quick Start
 1. Install dependencies:
    ```bash
-   npm install
+   npm install --legacy-peer-deps
    ```
 2. Set your Gemini API key in `.env`:
    ```bash
@@ -28,3 +28,11 @@ Full-stack multilingual hospital OPD voice receptionist, clinical red-flag triag
    npm run build
    npm start
    ```
+
+## Deploy the full app on Render
+
+GitHub Pages only hosts static files and cannot run the Express API required by this app. Use the Render Blueprint instead:
+
+1. Open [Deploy to Render](https://render.com/deploy?repo=https://github.com/thanulathareddyr/innov8ors-caredesk) and sign in.
+2. Review the `innov8ors-caredesk` web service and enter `GEMINI_API_KEY` as a secret when prompted.
+3. Create the service. Render will build the Vite frontend, start the Express server, and provide a public `onrender.com` URL.
