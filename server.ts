@@ -11,8 +11,8 @@ import type { CallLanguage, LiveCall, PatientRecord } from './src/types/caredesk
 const PORT = Number(process.env.PORT) || 3000;
 const ROOT_DIR = path.resolve(process.cwd());
 
-const EXCLUDED_DIRS = new Set(['node_modules', '.git', 'data', '.aistudio']);
-const EXCLUDED_FILES = new Set(['.env', '.env.local', '.DS_Store']);
+const EXCLUDED_DIRS = new Set(['node_modules', '.git', 'data', '.aistudio', 'dist']);
+const EXCLUDED_FILES = new Set(['.DS_Store']);
 
 function formatNowTime(): string {
   return new Date().toLocaleTimeString('en-US', {
@@ -25,7 +25,11 @@ function formatNowTime(): string {
 function addDirectoryToZip(zip: JSZip, dirPath: string, relativeBase = ''): void {
   const entries = fs.readdirSync(dirPath, { withFileTypes: true });
   for (const entry of entries) {
-    if (EXCLUDED_DIRS.has(entry.name) || EXCLUDED_FILES.has(entry.name)) {
+    if (
+      EXCLUDED_DIRS.has(entry.name) ||
+      EXCLUDED_FILES.has(entry.name) ||
+      (entry.name.startsWith('.env') && entry.name !== '.env.example')
+    ) {
       continue;
     }
     const fullPath = path.resolve(dirPath, entry.name);
@@ -33,6 +37,9 @@ function addDirectoryToZip(zip: JSZip, dirPath: string, relativeBase = ''): void
       continue;
     }
     const zipPath = relativeBase ? `${relativeBase}/${entry.name}` : entry.name;
+    if (zipPath === 'public/assets/aistudio') {
+      continue;
+    }
     if (entry.isDirectory()) {
       addDirectoryToZip(zip, fullPath, zipPath);
     } else if (entry.isFile()) {
@@ -48,12 +55,15 @@ async function startServer(): Promise<void> {
 
   // Health Check
   app.get('/api/health', (_req: Request, res: Response) => {
+    const apiKey = process.env.GEMINI_API_KEY?.trim();
+    const geminiConfigured = Boolean(
+      apiKey && apiKey !== 'MY_GEMINI_API_KEY' && apiKey !== 'paste_key_here'
+    );
     res.json({
       ok: true,
       service: 'CareDesk Live API',
-      geminiConfigured: Boolean(
-        process.env.GEMINI_API_KEY && process.env.GEMINI_API_KEY !== 'MY_GEMINI_API_KEY'
-      ),
+      geminiConfigured,
+      mode: geminiConfigured ? 'live-gemini' : 'demo-fallback',
     });
   });
 
