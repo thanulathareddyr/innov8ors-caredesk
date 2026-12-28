@@ -1,0 +1,181 @@
+text,department,language
+"I need a routine heart checkup and ECG appointment",Cardiology,English
+"My blood pressure readings have been high all week",Cardiology,English
+"Feeling occasional palpitations after walking fast",Cardiology,English
+"Doctor asked me to repeat my lipid profile and echo",Cardiology,English
+"Need follow up with Dr Ananya for hypertension tablets",Cardiology,English
+"Experiencing mild pulse racing at night when lying down",Cardiology,English
+"Booking annual cardiac risk screening for my father",Cardiology,English
+"My cholesterol report came back slightly elevated",Cardiology,English
+"Want to consult cardiologist about blood pressure monitor",Cardiology,English
+"Follow up visit for past stent checkup next week",Cardiology,English
+"Heart beat thoda fast lag raha hai jab stairs chadhta hoon",Cardiology,Hinglish
+"BP high reh raha hai subah se, cardiologist dikhana hai",Cardiology,Hinglish
+"Mera ECG aur echo test report review karwana hai",Cardiology,Hinglish
+"Papa ka blood pressure control ke liye Dr Vikram se milna hai",Cardiology,Hinglish
+"Cholesterol badh gaya hai, heart checkup slot chahiye",Cardiology,Hinglish
+"Routine dil ki jaanch aur lipid test book karna hai",Cardiology,Hinglish
+"Hypertension ka follow up appointment kal mil sakta hai",Cardiology,Hinglish
+"Ghabrahat nahi hai par pulse irregular feel ho raha hai",Cardiology,Hinglish
+"BP ki dawai ka dose check karwane cardiologist chahiye",Cardiology,Hinglish
+"Heart specialist ka morning slot available hai kya",Cardiology,Hinglish
+"BP control nahi ho raha hai, doctor se milna hai",Cardiology,Hindi
+"Dil ki dhadkan tez hone ka routine checkup karwana hai",Cardiology,Hindi
+"Mera lipid profile report aa gaya hai, dikhana hai",Cardiology,Hindi
+"Uchch raktchaap ke liye cardio OPD slot chahiye",Cardiology,Hindi
+"Papa ke heart checkup ke liye appointment dijiye",Cardiology,Hindi
+"Nanage BP jaasti agide, cardiologist appointment beku",Cardiology,Kannada
+"ECG mattu echo checkup madisabeku ivattu",Cardiology,Kannada
+"Cholesterol report bandide, heart doctor hatra torisabeku",Cardiology,Kannada
+"Hrudaya checkup ge Dr Ananya slot sigutta",Cardiology,Kannada
+"Rakta ottada follow up checkup ge appointment kodi",Cardiology,Kannada
+"My fasting blood sugar is high and need HbA1c review",Endocrinology,English
+"Looking to book thyroid checkup with Dr Siddharth",Endocrinology,English
+"Need insulin dose adjustment review with endocrinologist",Endocrinology,English
+"Diagnosed with diabetes last year and due for quarterly visit",Endocrinology,English
+"My TSH report shows borderline thyroid levels",Endocrinology,English
+"Want consultation for sudden weight gain and low thyroid",Endocrinology,English
+"Checking if Dr Siddharth has evening slot for glucose test",Endocrinology,English
+"Need PCOS hormonal profile review with endocrinology",Endocrinology,English
+"Blood glucose spikes after meals every afternoon",Endocrinology,English
+"Follow up appointment for diabetes medication review",Endocrinology,English
+"Mera sugar level badh gaya hai, HbA1c test dikhana hai",Endocrinology,Hinglish
+"Thyroid report aa gaya hai, Dr Siddharth se consult karna hai",Endocrinology,Hinglish
+"Fasting glucose 210 aaya hai, endocrinologist slot chahiye",Endocrinology,Hinglish
+"Mummy ka diabetes follow up aur insulin check karwana hai",Endocrinology,Hinglish
+"Thyroid ki goli change karni hai ya nahi poochna hai",Endocrinology,Hinglish
+"Hormone imbalance ke liye checkup book karna hai",Endocrinology,Hinglish
+"Random blood sugar high aa raha hai teen din se",Endocrinology,Hinglish
+"Sugar patient hoon, quarterly review slot chahiye",Endocrinology,Hinglish
+"TSH level high hai, kaunse doctor ko dikhaoon",Endocrinology,Hinglish
+"Weight gain aur fatigue ke saath thyroid test karna hai",Endocrinology,Hinglish
+"Madhumeha ke liye routine jaanch ka samay chahiye",Endocrinology,Hindi
+"Mera fasting sugar badha hua hai, doctor dikhayein",Endocrinology,Hindi
+"Thyroid ki report check karwane ke liye appointment dijiye",Endocrinology,Hindi
+"Insulin review ke liye endocrinology OPD chahiye",Endocrinology,Hindi
+"Sugar control ke liye pariksha karwani hai",Endocrinology,Hindi
+"Nanna sugar level jaasti agide, HbA1c check madabeku",Endocrinology,Kannada
+"Thyroid report bandide, Dr Siddharth slot sigutta",Endocrinology,Kannada
+"Diabetes follow up ge endocrinologist beku",Endocrinology,Kannada
+"Insulin dose bagge doctor jote matadabeku",Endocrinology,Kannada
+"Hormone test report torisakke appointment kodi",Endocrinology,Kannada
+"My right knee hurts whenever I climb stairs",Orthopedics,English
+"Twisted my ankle playing badminton yesterday evening",Orthopedics,English
+"Having lower back pain and stiffness since last week",Orthopedics,English
+"Need orthopedic opinion for frozen shoulder pain",Orthopedics,English
+"Doctor suggested X-ray review for hairline fracture",Orthopedics,English
+"Swelling in my left wrist after lifting heavy box",Orthopedics,English
+"Booking follow up with Dr Rajesh Nair for knee replacement",Orthopedics,English
+"Joint pain in both knees worse in the morning",Orthopedics,English
+"My elbow aches when straightening my arm fully",Orthopedics,English
+"Neck pain radiating slightly toward my shoulder blade",Orthopedics,English
+"Ghutne mein dard hai seedhi chadhne par",Orthopedics,Hinglish
+"Kamar dard bahut ho raha hai subah uthne ke baad",Orthopedics,Hinglish
+"Pair moch aa gayi hai, ortho doctor dikhana hai",Orthopedics,Hinglish
+"Mera X-ray aur MRI report Dr Rajesh Nair ko dikhana hai",Orthopedics,Hinglish
+"Kandhe mein stiffness aur joint pain hai do hafte se",Orthopedics,Hinglish
+"Haddi mein chot lagi hai, cast check karwana hai",Orthopedics,Hinglish
+"Back pain ke liye orthopedic consultation book karo",Orthopedics,Hinglish
+"Wrist mein sujan aur dard hai girne ke baad",Orthopedics,Hinglish
+"Fracture follow up slot available hai kya aaj",Orthopedics,Hinglish
+"Heel pain aur ankle sprain ke liye kaunse doctor milenge",Orthopedics,Hinglish
+"Mere ghutno mein sujan aur dard rehta hai",Orthopedics,Hindi
+"Peeth aur kamar dard ke liye haddi rog visheshagya chahiye",Orthopedics,Hindi
+"Haath ki kalai mein chot hai, X-ray karwana hai",Orthopedics,Hindi
+"Jodo ke dard ke liye appointment book kijiye",Orthopedics,Hindi
+"Girdan aur kandhe mein jakdan hai kai din se",Orthopedics,Hindi
+"Nanna mandi novu tumba ide, stairs hatuvaga novagutte",Orthopedics,Kannada
+"Bennu novu mattu kamar novu ge ortho doctor beku",Orthopedics,Kannada
+"Kaalu moch agide, X-ray torisakke Dr Rajesh slot kodi",Orthopedics,Kannada
+"Bhuja novu agtide, bone specialist appointment beku",Orthopedics,Kannada
+"Kaili fracture follow up ge naale slot sigutta",Orthopedics,Kannada
+"My eyes feel itchy and watery since yesterday",Ophthalmology,English
+"Need routine eye power checkup and new glasses prescription",Ophthalmology,English
+"Blurred vision in my left eye when reading small text",Ophthalmology,English
+"Booking cataract screening for my grandmother this week",Ophthalmology,English
+"Dry eyes and burning sensation from laptop screen work",Ophthalmology,English
+"Want consultation with Dr Kavitha Hegde for red eye",Ophthalmology,English
+"Need annual retinal check for diabetic eye screening",Ophthalmology,English
+"Experiencing mild eye strain and headache after reading",Ophthalmology,English
+"Dust went into my eye and it keeps watering slightly",Ophthalmology,English
+"Follow up appointment after cataract surgery last month",Ophthalmology,English
+"Aankhon mein jalan aur paani aa raha hai subah se",Ophthalmology,Hinglish
+"Chashme ka number check karwana hai eye doctor se",Ophthalmology,Hinglish
+"Left eye se thoda blur dikh raha hai do din se",Ophthalmology,Hinglish
+"Dadi ka motiyabind checkup Dr Kavitha Hegde se book karo",Ophthalmology,Hinglish
+"Aankh laal ho gayi hai aur khujli ho rahi hai",Ophthalmology,Hinglish
+"Screen work se dry eyes aur eye pain lag raha hai",Ophthalmology,Hinglish
+"Retina scan aur vision test ke liye appointment chahiye",Ophthalmology,Hinglish
+"Contact lens irritation ke liye eye specialist chahiye",Ophthalmology,Hinglish
+"Aankh ke doctor ka morning slot mil sakta hai kal",Ophthalmology,Hinglish
+"Cataract surgery follow up checkup karwana hai",Ophthalmology,Hinglish
+"Aankhon mein dhundhla dikh raha hai, jaanch karwani hai",Ophthalmology,Hindi
+"Netra chikitsak se chashme ka number badalwana hai",Ophthalmology,Hindi
+"Aankh laal hai aur dard ho raha hai",Ophthalmology,Hindi
+"Motiyabind pariksha ke liye appointment dijiye",Ophthalmology,Hindi
+"Meri aankhon mein rukhapan aur jalan hai",Ophthalmology,Hindi
+"Nanna kannu tumba irritation mattu urita ide",Ophthalmology,Kannada
+"Eye checkup mattu glass power test madisabeku",Ophthalmology,Kannada
+"Dr Kavitha Hegde avara appointment sigutta naale",Ophthalmology,Kannada
+"Kannu kempagide mattu neeru baruttide",Ophthalmology,Kannada
+"Cataract checkup ge eye doctor slot book madi",Ophthalmology,Kannada
+"I have mild fever and body ache since yesterday",General Medicine,English
+"Suffering from common cold, sneezing, and sore throat",General Medicine,English
+"Need a general physician for persistent dry cough",General Medicine,English
+"Feeling unusually tired and weak all week",General Medicine,English
+"Mild stomach upset and acidity after eating outside",General Medicine,English
+"Want to book routine annual full body health checkup",General Medicine,English
+"Need medical fitness certificate for office joining",General Medicine,English
+"Experiencing mild tension headache since morning",General Medicine,English
+"Seasonal flu symptoms and runny nose for three days",General Medicine,English
+"Consult Dr Arvind Deshpande for viral fever follow up",General Medicine,English
+"Halka bukhar aur sard dard hai kal raat se",General Medicine,Hinglish
+"Sardi khansi aur gala kharab hai do din se",General Medicine,Hinglish
+"Pet mein acidity aur gas problem ho rahi hai",General Medicine,Hinglish
+"Thakaan aur kamzori lag rahi hai, general checkup chahiye",General Medicine,Hinglish
+"Viral fever lag raha hai, Dr Arvind Deshpande slot dijiye",General Medicine,Hinglish
+"General physician ka appointment aaj mil jayega kya",General Medicine,Hinglish
+"Body pain aur cold ke liye medicine consultation chahiye",General Medicine,Hinglish
+"Annual health checkup aur blood test review book karo",General Medicine,Hinglish
+"Office medical certificate ke liye doctor se milna hai",General Medicine,Hinglish
+"Loose motion nahi hai par halka indigestion chal raha hai",General Medicine,Hinglish
+"Mujhe bukhar aur khansi hai, sadharan chikitsak chahiye",General Medicine,Hindi
+"Pet dard aur badhazmi ki samasya ho rahi hai",General Medicine,Hindi
+"Sardi zukam ke liye aaj ka appointment chahiye",General Medicine,Hindi
+"Sharir mein dard aur thakan ke liye jaanch karwani hai",General Medicine,Hindi
+"Sadharan health checkup ke liye samay dijiye",General Medicine,Hindi
+"Nanage jwara mattu nemmadi illa ninninda",General Medicine,Kannada
+"Shita mattu kemmu ide, general doctor appointment beku",General Medicine,Kannada
+"Hotte novu mattu acidity agtide ivattu",General Medicine,Kannada
+"Thumba sustu agtide, routine checkup ge Dr Arvind sigtara",General Medicine,Kannada
+"Tale novu mattu viral fever bagge check madabeku",General Medicine,Kannada
+"Severe crushing chest pain radiating to left arm right now",Emergency,English
+"My father suddenly collapsed and is not waking up",Emergency,English
+"Difficulty breathing and lips turning bluish immediately",Emergency,English
+"Slurred speech and drooping face on one side suddenly",Emergency,English
+"Uncontrolled heavy bleeding after a deep head injury",Emergency,English
+"Severe allergic reaction with throat swelling and gasping",Emergency,English
+"Patient is having continuous seizure convulsions right now",Emergency,English
+"Sudden severe chest tightness with profuse cold sweating",Emergency,English
+"Child swallowed sharp object and is choking right now",Emergency,English
+"Major road accident trauma with broken leg bleeding badly",Emergency,English
+"Subah se chhati mein tez dard aur left arm numb ho raha hai",Emergency,Hinglish
+"Saans bilkul nahi aa rahi aur behoshi jaisa lag raha hai",Emergency,Hinglish
+"Papa achanak gir gaye aur uth nahi rahe hain emergency hai",Emergency,Hinglish
+"Chehra ek taraf tedha ho gaya aur bolne mein dikkat hai",Emergency,Hinglish
+"Seene mein bharipan aur thanda pasina aa raha hai abhi",Emergency,Hinglish
+"Bahut zyada bleeding ho rahi hai head injury ke baad",Emergency,Hinglish
+"Gala sooj raha hai aur saans ruk rahi hai allergy se",Emergency,Hinglish
+"Mirgi ke daure lagatar aa rahe hain turant madad karo",Emergency,Hinglish
+"Accident ho gaya hai behosh patient ko emergency la rahe",Emergency,Hinglish
+"Honth neele pad rahe hain aur saans phool rahi hai",Emergency,Hinglish
+"Chhati mein bhayankar dard aur paseena aa raha hai",Emergency,Hindi
+"Mareez ko saans lene mein gambhir takleef hai abhi",Emergency,Hindi
+"Achanak lakwa jaisa asar aur awaaz ladkhada rahi hai",Emergency,Hindi
+"Sarr mein gehri chot aur lagatar khoon beh raha hai",Emergency,Hindi
+"Vyakti behosh ho gaya hai turant ambulance bhejo",Emergency,Hindi
+"Ede novu tumba jaasti ide mattu kai maragattide",Emergency,Kannada
+"Usirada madakke agta illa, thumba emergency ide",Emergency,Kannada
+"Appa takshana biddare mattu matadta illa",Emergency,Kannada
+"Thumba rakta baruttide accident agide turantu help madi",Emergency,Kannada
+"Mukha onde kade agide mattu matu sarigilla",Emergency,Kannada

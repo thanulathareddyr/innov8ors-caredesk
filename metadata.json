@@ -1,0 +1,6 @@
+{
+  "name": "CareDesk Live",
+  "description": "Multilingual hospital OPD voice AI receptionist with deterministic <50ms clinical red-flag guardrails, grounded SOP retrieval, warm triage handoffs, and WhatsApp no-show recovery.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
